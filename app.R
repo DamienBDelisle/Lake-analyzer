@@ -1,5 +1,4 @@
 
-setwd("C:/Users/BOIDA4/OneDrive - QC380/Documents/ZELS/Quota_ZELS_2026")
 
 # ============================================================
 # app.R — Lake Analyszer
